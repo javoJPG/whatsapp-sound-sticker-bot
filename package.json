@@ -1,0 +1,17 @@
+{
+  "name": "whatsapp-sound-sticker-bot",
+  "version": "1.0.0",
+  "description": "Bot de WhatsApp para crear stickers con sonido (Sound Stickers) desde videos e imágenes",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "latest",
+    "@wppconnect/wa-proto": "latest",
+    "node-webpmux": "^3.2.1",
+    "pino": "^9.0.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
